@@ -15,7 +15,7 @@
 
 ## 📊 Development
 
-![Repositories](https://img.shields.io/badge/Repositories-9-blue?style=for-the-badge)
+![Repositories](https://img.shields.io/badge/Repositories-7-blue?style=for-the-badge)
 
 
 ---
