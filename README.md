@@ -1,11 +1,9 @@
+
 # 👋 Hi, I'm Poyraz Ege Çelebi
 
 <div align="center">
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pyrzegeclb&show_icons=true&theme=tokyonight)
-
-
-
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pyrzegeclb&layout=compact&theme=tokyonight)
 
@@ -17,7 +15,6 @@
 
 ![Repositories](https://img.shields.io/badge/Repositories-7-blue?style=for-the-badge)
 
-
 ---
 
 ## 🚀 Featured Projects
@@ -28,4 +25,6 @@
 
 ---
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=pyrzegeclb&theme=tokyo-night)
+## 📈 GitHub Activity
+
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=pyrzegeclb&theme=tokyo-night)
